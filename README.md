@@ -41,7 +41,7 @@ Add this to your MCP client configuration:
 - Node.js 18 or newer
 - An Apify API token from [console.apify.com/account/integrations](https://console.apify.com/account/integrations)
 
-The actor is free. Since 2026-10-12 it declares no paid event, so the only charge is Apify's platform start event, `apify-actor-start`, at $0.00005 per GB of run memory. This server starts the run at 512 MB, the actor's own default, so a run costs $0.00005 whatever the number of companies. The [actor page](https://apify.com/mambalabs/linkedin-company-presence-mapper) carries the current pricing.
+Since 2026-11-18 the actor charges `company-row` at $0.0046 per company row returned, on every Apify plan, plus Apify's platform start event, `apify-actor-start`, at $0.00005 per GB of run memory. This server starts the run at 512 MB, the actor's own default. The [actor page](https://apify.com/mambalabs/linkedin-company-presence-mapper) carries the current pricing.
 
 What it returns, measured 2026-10-12 on 6 domains: a verified page URL, name and tagline on 5, a follower count on 2, firmographics on none.
 
