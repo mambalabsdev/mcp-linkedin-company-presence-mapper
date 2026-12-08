@@ -1,0 +1,25 @@
+{
+  "name": "mcp-linkedin-company-presence-mapper",
+  "version": "1.2.4",
+  "description": "MCP server for the Mamba Labs LinkedIn Company Page Mapper actor on Apify. Free. Resolve a company domain to its verified LinkedIn page, with name and tagline, and a follower count on some companies. No firmographics. No request to LinkedIn.",
+  "mcpServers": {
+    "mcp-linkedin-company-presence-mapper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-linkedin-company-presence-mapper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
