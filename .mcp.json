@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-linkedin-company-presence-mapper"
+        "@mambalabsdev/mcp-linkedin-company-presence-mapper@1.2.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

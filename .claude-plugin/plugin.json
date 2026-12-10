@@ -1,0 +1,47 @@
+{
+  "name": "mamba-linkedin-company-presence-mapper",
+  "displayName": "LinkedIn Company Page Mapper",
+  "version": "1.2.4",
+  "description": "MCP server for the Mamba Labs LinkedIn Company Page Mapper actor on Apify. Resolve a company domain to its LinkedIn page, verified against the company's own site, with follower count from search results. No request to LinkedIn.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-company-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/mcp-linkedin-company-presence-mapper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linkedin",
+    "company-data",
+    "follower-counts",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/linkedin-company-presence-mapper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-linkedin-company-presence-mapper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-linkedin-company-presence-mapper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-linkedin-company-presence-mapper@1.2.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
