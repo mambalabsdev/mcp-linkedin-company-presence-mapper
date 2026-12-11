@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs **LinkedIn Company Page Mapper** actor on Apify.
 
+![LinkedIn Company Page Mapper output sample](docs/screenshots/linkedin-company-presence-mapper.png)
+
 Free. Resolve a company domain to its LinkedIn page, verified against the company's own site, with its name and tagline, and a follower count on some companies. No firmographics. No request is sent to LinkedIn.
 
 ## What it does
