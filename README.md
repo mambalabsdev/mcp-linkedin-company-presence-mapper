@@ -66,6 +66,8 @@ Tool: `map_linkedin_company_presence`
 
 ## Reading the output
 
+New on 2026-12-11: every row also carries `x_url`, `facebook_url`, `instagram_url`, and `youtube_url`.
+
 Every row carries a per platform `_status` field, and it is the field to read
 first. The vocabulary is the same across the whole Mamba Labs social family:
 
